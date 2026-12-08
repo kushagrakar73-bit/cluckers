@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu & Prices – Cluckers Fried Chicken, Nagpur</title>
+<meta name="description" content="Full Cluckers menu with prices: fried chicken, burgers, wraps, starters and combos.">
+<meta property="og:title" content="Menu & Prices – Cluckers Fried Chicken, Nagpur">
+<meta property="og:description" content="Full Cluckers menu with prices: fried chicken, burgers, wraps, starters and combos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="nav">
+<a href="index.html" class="display brand">CLUCKERS</a>
+<nav class="links" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html" class="active">Menu</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div style="display:flex;gap:8px;align-items:center"><a href="tel:+917126625566" class="btn btn-p btn-sm">📞 <span class="hide-sm">0712 662 5566</span><span class="show-sm">Call</span></a>
+<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button></div>
+</div></header>
+<main>
+<section class="pad wrap"><h2 class="display">The Menu</h2>
+<p class="sub">Tap + to build your order, then call us with it. Prices in ₹, taxes extra.</p>
+<div class="cats" id="cats"></div>
+<div class="tools"><button class="chip" id="all">All</button>
+<label class="chip"><input type="checkbox" id="veg"> Veg only</label>
+<div class="search"><input id="q" type="search" placeholder="🔍 Search dishes" aria-label="Search dishes"></div></div>
+<ul class="items" id="items"></ul></section>
+</main>
+<footer><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="contact.html">Contact</a></nav>
+© <span id="year"></span> Cluckers Fried Chicken, Poonam Chambers, Sadar, Nagpur · <a href="tel:+917126625566">0712 662 5566</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
